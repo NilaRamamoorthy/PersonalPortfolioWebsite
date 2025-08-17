@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h2>Welcome to my Portfolio</h2>
+    <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Profile Image" width="200">
+    {% if available %}
+        <p><b>Available for hire!</b></p>
+    {% endif %}
+{% endblock %}
